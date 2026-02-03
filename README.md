@@ -12,22 +12,22 @@
 
 ---
 
-<h3 align="left">👨‍💻 Обо мне</h3>
+<h3 align="left">👨‍💻 About me</h3>
 
 <div align="left">
   <p>
-    Аспирант и ассистент <b>STI NUST MISIS</b>. Исследую и развиваю компьютерное зрение, совмещая научные эксперименты и инженерные пайплайны.
+    Graduate research assistant at <b>STI NUST MISIS</b>. I research and develop computer vision systems, combining scientific experiments with engineering pipelines.
   </p>
   <ul>
-    <li><b>Исследую задачи:</b> детекция, семантическая сегментация и трекинг объектов.</li>
-    <li><b>Сравниваю архитектуры:</b> CNN и Transformers, подбираю оптимальные конфигурации под задачу.</li>
-    <li><b>Выстраиваю процессы:</b> сбор и подготовка данных, обучение моделей, воспроизводимые эксперименты.</li>
+    <li><b>Research focus:</b> object detection, semantic segmentation, and object tracking.</li>
+    <li><b>Architecture comparison:</b> CNN and Transformers — selecting optimal configurations for the task.</li>
+    <li><b>Process design:</b> data collection and preparation, model training, reproducible experiments.</li>
   </ul>
 </div>
 
 ---
 
-<h3 align="left">🧰 Основные технологии</h3>
+<h3 align="left">🧰 Tech stack</h3>
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -46,10 +46,10 @@
 
 ---
 
-<h3 align="left">📌 Проекты (курс)</h3>
+<h3 align="left">📌 Course projects</h3>
 
 <p align="left">
-Проекты, реализованные в рамках курса по компьютерному зрению от Яндекс Практикума, собраны в репозитории:
+Projects completed during the Yandex Practicum computer vision course:
 </p>
 
 <p align="left">
